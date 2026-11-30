@@ -1,0 +1,23 @@
+
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+
+# Build output
+**/bin/
+**/obj/
+
+# Compressed backup files
+*.zip
+*.rar
+
+# Compiled files
+*.exe
+*.dll
+*.pdb
+
+# Temporary files
+*.log
+Thumbs.db
+.DS_Store
